@@ -5,10 +5,10 @@ declare(strict_types=1);
 namespace Ksfraser\PRO;
 
 use Ksfraser\CommonDb\Contract\DbConnectionInterface;
+use Ksfraser\Encryption\KeyManagementInterface;
+use Ksfraser\Encryption\OpenSSLKeyManagement;
 use Ksfraser\PRO\Encryption\DataEncryptionService;
-use Ksfraser\PRO\Encryption\KeyManagementInterface;
 use Ksfraser\PRO\Encryption\MasterKeyService;
-use Ksfraser\PRO\Encryption\OpenSSLKeyManagement;
 use Ksfraser\PRO\Encryption\UserKeyRepository;
 use Ksfraser\PRO\Sharing\SectionSharingService;
 

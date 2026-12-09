@@ -5,11 +5,11 @@ declare(strict_types=1);
 namespace Ksfraser\PRO\Sharing;
 
 use Ksfraser\CommonDb\Contract\DbConnectionInterface;
+use Ksfraser\Encryption\Exception\EncryptionException;
 use Ksfraser\PRO\DTO\EncryptedPayload;
 use Ksfraser\PRO\DTO\SectionShare;
 use Ksfraser\PRO\Encryption\DataEncryptionService;
 use Ksfraser\PRO\Exception\AccessDeniedException;
-use Ksfraser\PRO\Exception\EncryptionException;
 
 /**
  * Section sharing business logic.

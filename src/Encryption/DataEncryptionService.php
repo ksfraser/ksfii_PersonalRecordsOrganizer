@@ -5,10 +5,11 @@ declare(strict_types=1);
 namespace Ksfraser\PRO\Encryption;
 
 use Ksfraser\CommonDb\Contract\DbConnectionInterface;
+use Ksfraser\Encryption\Exception\KeyNotFoundException;
+use Ksfraser\Encryption\KeyManagementInterface;
+use Ksfraser\Encryption\OpenSSLKeyManagement;
 use Ksfraser\PRO\DTO\EncryptedPayload;
 use Ksfraser\PRO\Exception\AccessDeniedException;
-use Ksfraser\PRO\Exception\EncryptionException;
-use Ksfraser\PRO\Exception\KeyNotFoundException;
 
 /**
  * Two-layer encryption service (LUKS-style for database records).

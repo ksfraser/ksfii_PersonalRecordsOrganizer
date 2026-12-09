@@ -5,8 +5,9 @@ declare(strict_types=1);
 namespace Ksfraser\PRO\Encryption;
 
 use Ksfraser\CommonDb\Contract\DbConnectionInterface;
-use Ksfraser\PRO\Exception\EncryptionException;
-use Ksfraser\PRO\Exception\KeyNotFoundException;
+use Ksfraser\Encryption\Exception\EncryptionException;
+use Ksfraser\Encryption\Exception\KeyNotFoundException;
+use Ksfraser\Encryption\KeyManagementInterface;
 
 /**
  * App-owner master (master-master) key management.

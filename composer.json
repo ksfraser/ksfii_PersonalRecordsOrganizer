@@ -11,8 +11,15 @@
     ],
     "require": {
         "php": ">=7.3",
-        "ksfraser/ksf-common-db": "*"
+        "ksfraser/ksf-common-db": "*",
+        "ksfraser/ksf-encryption": "*"
     },
+    "repositories": [
+        {
+            "type": "vcs",
+            "url": "git@github.com:ksfraser/ksf-encryption.git"
+        }
+    ],
     "autoload": {
         "psr-4": {
             "Ksfraser\\PRO\\": "src/"
@@ -22,5 +29,7 @@
         "platform": {
             "php": "7.3"
         }
-    }
+    },
+    "minimum-stability": "dev",
+    "prefer-stable": true
 }

@@ -5,7 +5,7 @@ declare(strict_types=1);
 namespace Ksfraser\PRO\Encryption;
 
 use ksfraser\CommonDb\Contract\DbConnectionInterface;
-use Ksfraser\PRO\Exception\KeyNotFoundException;
+use Ksfraser\Encryption\Exception\KeyNotFoundException;
 
 /**
  * Persists and retrieves per-user encryption key pairs.
