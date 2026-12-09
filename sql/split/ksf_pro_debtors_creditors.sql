@@ -1,0 +1,26 @@
+CREATE TABLE IF NOT EXISTS `0_ksf_pro_debtors_creditors` (
+    id                  INT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
+    client_id           INT UNSIGNED NOT NULL,
+    row_type            VARCHAR(20) NOT NULL COMMENT 'creditor|debtor',
+    party               VARCHAR(200) NULL,
+    contact             VARCHAR(200) NULL,
+    address             VARCHAR(255) NULL,
+    phone               VARCHAR(50) NULL,
+    email               VARCHAR(255) NULL,
+    account_number      VARCHAR(100) NULL,
+    amount              VARCHAR(50) NULL,
+    date_of_loan        DATE NULL,
+    doc_location        VARCHAR(255) NULL,
+    party_person_id     INT UNSIGNED NULL,
+    party_org_id        INT UNSIGNED NULL,
+    debt_type_id        INT UNSIGNED NULL,
+    fa_record_id        INT UNSIGNED NULL,
+    wp_record_id        INT UNSIGNED NULL,
+    created_at          DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP,
+    updated_at          DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,
+
+    CONSTRAINT fk_dc_client FOREIGN KEY (client_id) REFERENCES `0_ksf_pro_clients`(id) ON DELETE CASCADE,
+    CONSTRAINT fk_dc_person FOREIGN KEY (party_person_id) REFERENCES `0_ksf_pro_persons`(id) ON DELETE SET NULL,
+    CONSTRAINT fk_dc_org FOREIGN KEY (party_org_id) REFERENCES `0_ksf_pro_organizations`(id) ON DELETE SET NULL,
+    KEY idx_client (client_id)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
