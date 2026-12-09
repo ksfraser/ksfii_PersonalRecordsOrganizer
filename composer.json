@@ -1,12 +1,25 @@
 {
-    "name": "estate-planning-manager/estate-planning-manager",
-    "description": "Estate Planning Manager WordPress Plugin",
-    "type": "project",
-    "require": {},
+    "name": "ksfraser/ksfii-pro",
+    "description": "KSF Personal Records Organizer - shared Business Logic package (schema, tables, DTOs, logic) consumed by the FA advisor portal (ksfii_FA_PRO) and WP customer portal (ksfii_WP_PRO).",
+    "type": "library",
+    "license": "GPL-2.0-or-later",
+    "authors": [
+        {
+            "name": "Kevin Fraser",
+            "email": "kevin@ksfraser.ca"
+        }
+    ],
+    "require": {
+        "php": ">=7.3"
+    },
     "autoload": {
         "psr-4": {
-            "EstatePlanningManager\\Models\\": "wordpress-plugin/estate-planning-manager/public/models/",
-            "EstatePlanningManager\\Sections\\": "wordpress-plugin/estate-planning-manager/public/sections/"
+            "Ksfraser\\PRO\\": "src/"
+        }
+    },
+    "config": {
+        "platform": {
+            "php": "7.3"
         }
     }
 }
