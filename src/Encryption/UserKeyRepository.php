@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace Ksfraser\PRO\Encryption;
 
-use Ksfraser\CommonDb\Contract\DbConnectionInterface;
+use ksfraser\CommonDb\Contract\DbConnectionInterface;
 use Ksfraser\PRO\Exception\KeyNotFoundException;
 
 /**
